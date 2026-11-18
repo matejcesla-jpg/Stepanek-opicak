@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="cs">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Dort</title>
+  <link rel="icon" type="image/png" href="/images/durt.png">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.1/dist/css/bootstrap.min.css" rel="stylesheet"
+    integrity="sha384-B/GM4XqrwHnWXNOWMbloTmrYXZg10cakYGmpfsR/bbzQ6JAJI4ihuyADKLnBgrCe" crossorigin="anonymous">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+
+  <nav class="navbar lg:navbar-expand site-nav" data-bs-theme="dark">
+    <div class="container">
+      <a class="navbar-brand d-flex align-items-center gap-2" href="#domu">
+        <img src="/images/01-macaque-selfie-naruto-indonesia.jpg" alt="Logo MonkeyLand" width="48" height="48">
+        <span class="brand-copy"><strong>MonkeyLand</strong><small>Chovatelská stanice</small></span>
+      </a>
+      <button class="btn-icon navbar-toggler" type="button" data-bs-toggle="drawer" data-bs-target="#navbarMenu"
+        aria-controls="navbarMenu" aria-expanded="false" aria-label="Otevřít navigaci"><span class="navbar-toggler-icon"
+          aria-hidden="true"></span></button>
+      <dialog class="drawer drawer-end" tabindex="-1" id="navbarMenu" aria-labelledby="navbarMenuLabel">
+        <div class="drawer-header">
+          <h5 class="drawer-title" id="navbarMenuLabel">MonkeyLand</h5><button type="button" class="btn-close"
+            data-bs-dismiss="drawer" aria-label="Zavřít"></button>
+        </div>
+
+
+        <div class="drawer-body d-flex align-items-lg-center gap-3">
+          <ul class="nav navbar-nav mx-auto gap-lg-3">
+            <li class="nav-item"><a class="nav-link" href="domu.html">Domů</a></li>
+            <li class="nav-item"><a class="nav-link" href="zvirata.html">Naše zvířata</a></li>
+            <li class="nav-item"><a class="nav-link" href="mladata.html">Mláďata</a></li>
+            <li class="nav-item"><a class="nav-link" href="#pece">O plemeni & Péče</a></li>
+          </ul>
+
+          <div class="nav-actions d-flex gap-2"><a class="btn-outline rounded-pill contact-button" href="#kontakt"><i
+                class="bi bi-envelope"></i> Kontakt</a></div>
+        </div>
+      </dialog>
+    </div>
+  </nav>
+
+  <header class="hero-mladata">
+    <div class="container hero-inner">
+      <div class="hero-zvirata-copy">
+        <p class="eyebrow">CHOVATELSKÁ STANICE MONKEYLAND</p>
+        <h1>Malá Mláďata</h1>
+        <p class="hero-description">Naše mláďata vyrůstají v bezpečném a láskyplném prostředí. Dbáme na jejich zdraví,
+          správný vývoj a socializaci, aby byla připravena na svůj nový domov.</p>
+      </div>
+    </div>
+  </header>
+
+
+  <section class="galerie-mladata-grid">
+    <div class="container">
+      <div class="row text-center py-4">
+        <h1 class="md:col-4"><i class=""></i><span>Všechna Mláďata</span></h1>
+      </div>
+
+
+
+      <hr class="section-divider">
+      <div class="grid grid-cols-4">
+
+        <div class="card-zvire" style="max-width: 320px">
+          <img src="/images/jamie-haughton-Z05GiksmqYU-unsplash.jpg" class="card-img-top"><span
+            class="status free">Volné</span>
+          <div class="card-body">
+            <h4 class="card-title">Baha</h4>
+            <p class="card-text">Some quick example text to build on the card title and make up the bulk of the card’s
+              content.</p>
+
+
+            <a href="#" class="btn-solid btn-purple">Detaily</a>
+          </div>
+        </div>
+
+        <div class="card-zvire" style="max-width: 320px">
+          <img src="/images/Snubby-in-Yunnan-Myanmar-borderlands-1-scaled-aspect-ratio-1920-1300.jpg"
+            class="card-img-top"><span class="status reserved">Rezervace</span>
+          <div class="card-body">
+            <h4 class="card-title">Dort</h4>
+            <p class="card-text">Some quick example text to build on the card title and make up the bulk of the card’s
+              content.</p>
+
+
+            <a href="#" class="btn-solid btn-purple">Detaily</a>
+          </div>
+        </div>
+
+        <div class="card-zvire" style="max-width: 320px">
+          <img
+            src="/images/photo-1572181784300-af56dd331250_1786084026224_1786084043619_e18ba7a5-3f18-49c9-8999-1f3434aeb31b_1786084673104_72e9c2fa-531a-410b-b863-62b7bde47c22.webp"
+            class="card-img-top"><span class="status free">Volné</span>
+          <div class="card-body">
+            <h4 class="card-title">Labubu</h4>
+            <p class="card-text">Some quick example text to build on the card title and make up the bulk of the card’s
+              content.</p>
+
+
+            <a href="#" class="btn-solid btn-purple">Detaily</a>
+          </div>
+        </div>
+
+        <div class="card-zvire" style="max-width: 320px">
+          <img src="/images/Kisumu01_PH.jpg" class="card-img-top"><span class="status home">V
+            novém domově</span>
+          <div class="card-body">
+            <h4 class="card-title">Štěpánek</h4>
+            <p class="card-text">Some quick example text to build on the card title and make up the bulk of the card’s
+              content.</p>
+
+
+            <a href="#" class="btn-solid btn-purple">Detaily</a>
+          </div>
+        </div>
+
+
+
+
+      </div>
+    </div>
+  </section>
+</body>

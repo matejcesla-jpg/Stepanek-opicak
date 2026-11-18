@@ -107,6 +107,11 @@ body {
     border-radius: 0 0 18px 18px
 }
 
+.hero-mladata {
+    min-height: 294px;
+    background: linear-gradient(90deg, rgba(10, 10, 10, .87) 0%, rgba(10, 10, 10, .67) 36%, rgba(10, 10, 10, .05) 70%), url('/images/Zvědavé\ mládě\ opice\ na\ stromě.png') center 20%/cover no-repeat;
+    border-radius: 0 0 18px 18px
+}
 
 .hero-inner {
     position: relative;
@@ -493,6 +498,7 @@ body {
     border-radius: 16px;
     overflow: hidden;
     box-shadow: 0 5px 20px rgba(0, 0, 0, 0.2);
+    position: relative;
 }
 
 
@@ -525,6 +531,20 @@ body {
 .zvirata-grid .card {
     width: 100%;
 }
+.galerie-mladata     {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 24px;
+    width: 100%;
+}
+.grid-cols-4 {
+  --bs-columns: 4;
+}
+
+.galerie-mladata .container {
+    max-width: 1200px;
+    margin: 0 auto;
+}
 
 .galerie {
     display: grid;
@@ -546,3 +566,14 @@ body {
     object-fit: cover;
     border-radius: 10px;
 }
+
+
+.section-divider {
+    border: none;
+    height: 1px;
+    background-color: #ad88c9;
+    opacity: 0.5;
+    margin: 60px auto;
+    width: 90%;
+}
+
